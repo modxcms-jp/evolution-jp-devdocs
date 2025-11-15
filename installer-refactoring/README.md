@@ -20,15 +20,18 @@ Evolution CMSのインストーラ（`install/`ディレクトリ）を段階的
 3. [**セキュリティ改善**](./02-security-improvements.md) - セキュリティ強化の詳細
 4. [**ディレクトリ構造**](./03-directory-structure.md) - 新しい構造とコーディング規約
 5. [**関数の整理計画**](./04-function-organization.md) - 散在する関数のクラス化計画
+6. [**モダンDB抽象化**](./05-query-builder-design.md) - モダンなDB抽象化レイヤー設計
+7. [**モダンPHPアーキテクチャ**](./06-modern-php-architecture.md) - 包括的なモダンPHP構成
+8. [**フロントエンドモダン化**](./07-frontend-modernization.md) - jQuery廃止とVanilla JS移行
 
 ## 優先実装項目
 
 ### Phase 1（現在）
 
 - [x] ドキュメント作成
-- [ ] 基礎ディレクトリ構造の作成
-- [ ] オートローダーの実装
-- [ ] 基本クラスの作成
+- [x] 基礎ディレクトリ構造の作成
+- [x] オートローダーの実装
+- [ ] 基本クラスの作成（Application, Container, Config）
 
 ### 高優先度（セキュリティ）
 
